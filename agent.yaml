@@ -1,0 +1,26 @@
+spec_version: "0.1.0"
+name: code-review-agent
+version: 1.0.0
+description: >
+  An AI-powered code review agent that analyzes GitHub PRs and code snippets
+  for quality, security vulnerabilities, and best practices. Provides structured
+  feedback with severity-rated issues and actionable suggestions.
+
+model:
+  preferred: claude-sonnet-4-6
+  fallback: gpt-4o
+
+skills:
+  - fetch-github-pr
+  - analyze-code-quality
+  - check-security
+
+knowledge:
+  - knowledge/code-review-guidelines.md
+
+tags:
+  - code-review
+  - security
+  - github
+  - developer-tools
+  - lyzr
